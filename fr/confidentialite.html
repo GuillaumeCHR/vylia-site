@@ -66,7 +66,7 @@ demandez une mise à jour, ou, si vous avez activé le scan automatique, avant c
   <li>la base de stalkerwares d'Echap, les indicateurs de logiciels espions de MVT, les listes de traqueurs,
       d'entreprises et de traqueurs déguisés d'AdGuard, la liste des applications préinstallées d'UAD-ng, et les
       fichiers de VYLIA (règles de score, alternatives, versions allégées, versions web, DNS privés, ressources d'aide,
-      descriptions des applications préinstallées), hébergés sur GitHub (<code>raw.githubusercontent.com</code>) ;</li>
+      descriptions des applications préinstallées, télémétrie des constructeurs d'après HaGeZi), hébergés sur GitHub (<code>raw.githubusercontent.com</code>) ;</li>
   <li>la liste de blocage du bouclier : EasyPrivacy (<code>easylist.to</code>).</li>
 </ul>
 <p>Ces requêtes n'envoient rien sur vos applications. Comme toute connexion, elles font connaître l'adresse IP de votre
@@ -76,7 +76,8 @@ ouvrent le magasin ou le navigateur, qui s'en chargent selon leur propre politiq
 <h2>6. Le bouclier (filtrage DNS)</h2>
 <p>Si vous l'activez, le bouclier crée un VPN local, sur le téléphone : il reçoit les requêtes DNS des applications,
 répond « introuvable » aux domaines de traqueurs de sa liste, et transmet les autres directement au serveur
-DNS de votre réseau, comme sans lui. Il bloque les traqueurs, pas les publicités qu'affichent les applications. Aucune requête ne passe par un serveur de Yogi Studio, et aucun journal des domaines
+DNS de votre réseau, comme sans lui. Il bloque les traqueurs, pas les publicités qu'affichent les applications. En option, désactivée par défaut, il bloque aussi les domaines
+de statistiques du constructeur de votre téléphone ; la marque est lue sur le téléphone et n'est envoyée nulle part. Aucune requête ne passe par un serveur de Yogi Studio, et aucun journal des domaines
 n'est conservé : seuls des compteurs sont enregistrés. Le reste du trafic ne passe pas par ce VPN.</p>
 
 <h2>7. Autorisations</h2>

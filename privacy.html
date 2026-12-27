@@ -62,7 +62,7 @@ The files are:</p>
   <li>the Exodus Privacy tracker database (<code>reports.exodus-privacy.eu.org</code>);</li>
   <li>Echap's stalkerware database, MVT's spyware indicators, AdGuard's lists of trackers, companies and disguised
       trackers, UAD-ng's list of preinstalled apps, and VYLIA's own files (scoring rules, alternatives, lighter
-      versions, web versions, private DNS providers, help resources, descriptions of preinstalled apps), hosted on GitHub (<code>raw.githubusercontent.com</code>);</li>
+      versions, web versions, private DNS providers, help resources, descriptions of preinstalled apps, phone makers' telemetry based on HaGeZi), hosted on GitHub (<code>raw.githubusercontent.com</code>);</li>
   <li>the shield's blocklist: EasyPrivacy (<code>easylist.to</code>).</li>
 </ul>
 <p>These requests send nothing about your apps. Like any connection, they reveal your phone's IP address to the site
@@ -72,7 +72,8 @@ which handle it under their own policies.</p>
 <h2>6. The shield (DNS filtering)</h2>
 <p>If you turn it on, the shield creates a local VPN, on the phone: it receives the apps' DNS requests, answers "not
 found" to the tracker domains on its list, and passes the others straight to your network's DNS server, as
-without it. It blocks trackers, not the ads that apps display. No request goes through a Yogi Studio server and no log of domains is kept: only counters are stored. The
+without it. It blocks trackers, not the ads that apps display. As an option, off by default, it also blocks your phone
+maker's statistics domains; the brand is read on the phone and sent nowhere. No request goes through a Yogi Studio server and no log of domains is kept: only counters are stored. The
 rest of the traffic does not go through this VPN.</p>
 
 <h2>7. Permissions</h2>
