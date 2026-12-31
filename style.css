@@ -42,3 +42,5 @@ footer { margin-top: 48px; font-size: 14px; color: var(--muted); }
 .grades dt { font-weight: 800; }
 .grades dd { margin: 0; color: var(--muted); }
 .card h2 { margin-top: 4px; }
+.cafe { display: block; width: fit-content; margin-top: 14px; }
+.cafe img { display: block; }
